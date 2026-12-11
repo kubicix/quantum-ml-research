@@ -1,0 +1,8 @@
+# Experiment (src/qml_vs_classical.py)
+numpy
+pennylane
+tensorflow
+
+# Benchmarks (benchmarks/*.py)
+psutil
+py-cpuinfo
